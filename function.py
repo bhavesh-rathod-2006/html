@@ -20,3 +20,7 @@ def total_price(price, quantity):
     return (f"tital price is => {total} " )
 
 print(total_price(100,4))
+
+def celebration():
+    cel = "Happy New Year"
+    return cel 
